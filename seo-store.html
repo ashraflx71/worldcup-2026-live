@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر السيو المتطور - كأس العالم 2026</title>
+    <meta name="description" content="محتوى SEO احترافي لمونديال 2026. مقالات حصرية متوافقة مع معايير جوجل، توليد آلي للمحتوى، خدمات أرشفة سريعة وقبول في AdSense.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0a0f1e, #0a1a2e);
+            color: #fff;
+            font-family: 'Tajawal', system-ui, sans-serif;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(135deg, rgba(57,255,20,0.1), rgba(0,243,255,0.1));
+            border-radius: 40px;
+            margin-bottom: 40px;
+            border: 1px solid rgba(57,255,20,0.3);
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            background: linear-gradient(135deg, #39ff14, #00f3ff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 15px;
+        }
+
+        .header p {
+            color: #ffd700;
+            font-size: 1.2rem;
+        }
+
+        .badge-header {
+            display: inline-block;
+            background: #ff3b30;
+            padding: 8px 20px;
+            border-radius: 40px;
+            font-size: 0.9rem;
+            margin-top: 15px;
+        }
+
+        /* الباقات */
+        .packages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .package-card {
+            background: rgba(17, 17, 17, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 28px;
+            padding: 30px;
+            border: 1px solid rgba(255,255,255,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+        }
+
+        .package-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        .package-card.featured {
+            border: 2px solid #ffd700;
+            background: linear-gradient(135deg, rgba(255,215,0,0.05), rgba(17,17,17,0.95));
+        }
+
+        .popular-badge {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #ffd700;
+            color: #000;
+            padding: 5px 20px;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        .package-card h2 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        .price {
+            text-align: center;
+            font-size: 2rem;
+            color: #00f3ff;
+            margin: 20px 0;
+            font-weight: bold;
+        }
+
+        .price small {
+            font-size: 0.9rem;
+            color: #888;
+        }
+
+        .features {
+            list-style: none;
+            margin: 25px 0;
+        }
+
+        .features li {
+            margin: 12px 0;
+            padding-right: 28px;
+            position: relative;
+        }
+
+        .features li::before {
+            content: "✓";
+            color: #39ff14;
+            position: absolute;
+            right: 0;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .btn-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        .btn {
+            display: block;
+            padding: 14px;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 60px;
+            font-weight: bold;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .btn-whatsapp {
+            background: transparent;
+            border: 2px solid #25D366;
+            color: #25D366;
+        }
+
+        .btn-whatsapp:hover {
+            background: #25D366;
+            color: #000;
+        }
+
+        .btn-instapay {
+            background: transparent;
+            border: 2px solid #00f3ff;
+            color: #00f3ff;
+        }
+
+        .btn-instapay:hover {
+            background: #00f3ff;
+            color: #000;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #39ff14, #00f3ff);
+            color: #000;
+            border: none;
+        }
+
+        /* مميزات إضافية */
+        .extra-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin: 50px 0;
+        }
+
+        .feature-box {
+            background: rgba(255,255,255,0.03);
+            border-radius: 20px;
+            padding: 25px;
+            text-align: center;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .feature-box h3 {
+            color: #ffd700;
+            margin-bottom: 15px;
+        }
+
+        /* نموذج الطلب السريع */
+        .quick-order {
+            background: rgba(0,0,0,0.5);
+            border-radius: 28px;
+            padding: 30px;
+            margin: 40px 0;
+            text-align: center;
+        }
+
+        .quick-order h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+
+        .order-form {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .order-form input, .order-form select {
+            padding: 12px 20px;
+            border-radius: 60px;
+            border: 1px solid rgba(255,255,255,0.2);
+            background: rgba(0,0,0,0.5);
+            color: #fff;
+            font-size: 1rem;
+            min-width: 200px;
+        }
+
+        .order-form input:focus, .order-form select:focus {
+            outline: none;
+            border-color: #39ff14;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.8rem;
+            opacity: 0.7;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: #00f3ff;
+            text-decoration: none;
+        }
+
+        @media (max-width: 700px) {
+            .header h1 { font-size: 1.8rem; }
+            .package-card h2 { font-size: 1.4rem; }
+            .price { font-size: 1.5rem; }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- الهيدر -->
+        <div class="header">
+            <h1>🛒 مصنع السيو المؤتمت</h1>
+            <p>محتوى كروي حصري - متوافق مع معايير Google News و AdSense</p>
+            <div class="badge-header">⚡ أكثر من 500 مقالة تم تسليمها بنجاح</div>
+        </div>
+
+        <!-- الباقات -->
+        <div class="packages-grid">
+            <!-- الباقة الأساسية -->
+            <div class="package-card">
+                <h2>📝 الباقة الأساسية</h2>
+                <div class="price">$8 <small>/ مقال</small></div>
+                <ul class="features">
+                    <li>10 مقالات حصرية SEO</li>
+                    <li>توزيع ذكي للكلمات المفتاحية</li>
+                    <li>تنسيق HTML نظيف</li>
+                    <li>تسليم خلال 24 ساعة</li>
+                    <li>دعم فني لمدة أسبوع</li>
+                </ul>
+                <div class="btn-group">
+                    <a href="https://wa.me/201280208018?text=مرحباً%20أستاذ%20أشرف،%20أريد%20الباقة%20الأساسية%20(10%20مقالات)" class="btn btn-whatsapp" target="_blank">📱 تواصل عبر واتساب</a>
+                    <a href="https://ipn.eg/S/ashrafhassan567/instapay/9OQj1p" class="btn btn-instapay" target="_blank">💳 دفع عبر InstaPay</a>
+                </div>
+            </div>
+
+            <!-- الباقة المتقدمة (الأكثر طلباً) -->
+            <div class="package-card featured">
+                <div class="popular-badge">⭐ الأكثر طلباً</div>
+                <h2>🚀 الباقة المتقدمة</h2>
+                <div class="price">$6 <small>/ مقال</small></div>
+                <ul class="features">
+                    <li>50 مقالة SEO متكاملة</li>
+                    <li>بحث معمق للكلمات المفتاحية</li>
+                    <li>صور محسنة + روابط داخلية</li>
+                    <li>جاهز لنشر فوري</li>
+                    <li>دعم فني لمدة شهر</li>
+                    <li>ملائم لقبول AdSense</li>
+                </ul>
+                <div class="btn-group">
+                    <a href="https://wa.me/201280208018?text=مرحباً%20أستاذ%20أشرف،%20أريد%20الباقة%20المتقدمة%20(50%20مقالة)" class="btn btn-whatsapp" target="_blank">📱 تواصل عبر واتساب</a>
+                    <a href="https://ipn.eg/S/ashrafhassan567/instapay/9OQj1p" class="btn btn-instapay" target="_blank">💳 دفع عبر InstaPay</a>
+                </div>
+            </div>
+
+            <!-- الباقة الشاملة -->
+            <div class="package-card">
+                <h2>🏆 الباقة الشاملة</h2>
+                <div class="price">$5 <small>/ مقال</small></div>
+                <ul class="features">
+                    <li>200+ مقالة شاملة</li>
+                    <li>تغطية كاملة لفرق المونديال</li>
+                    <li>توليد آلي + تحديث مستمر</li>
+                    <li>نشر تلقائي للموقع</li>
+                    <li>دعم فني لمدة 3 أشهر</li>
+                    <li>تقرير SEO شامل</li>
+                </ul>
+                <div class="btn-group">
+                    <a href="https://wa.me/201280208018?text=مرحباً%20أستاذ%20أشرف،%20أريد%20الباقة%20الشاملة%20(200+%20مقالة)" class="btn btn-whatsapp" target="_blank">📱 تواصل عبر واتساب</a>
+                    <a href="https://ipn.eg/S/ashrafhassan567/instapay/9OQj1p" class="btn btn-instapay" target="_blank">💳 دفع عبر InstaPay</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- مميزات إضافية -->
+        <div class="extra-features">
+            <div class="feature-box">
+                <h3>📊 تقارير SEO</h3>
+                <p>تقرير مفصل عن أداء مقالاتك وتحليل الكلمات المفتاحية</p>
+            </div>
+            <div class="feature-box">
+                <h3>🤖 توليد آلي</h3>
+                <p>تقنيات ذكاء اصطناعي لتوليد محتوى فريد وسريع</p>
+            </div>
+            <div class="feature-box">
+                <h3>⚡ تسليم فوري</h3>
+                <p>استلم مقالاتك جاهزة للنشر خلال 24 ساعة</p>
+            </div>
+            <div class="feature-box">
+                <h3>🔒 ضمان الجودة</h3>
+                <p>ضمان استرجاع الأموال إذا لم تكن راضياً عن المحتوى</p>
+            </div>
+        </div>
+
+        <!-- نموذج طلب سريع -->
+        <div class="quick-order">
+            <h3>📋 طلب سريع</h3>
+            <p>اختر الباقة واترك رقم هاتفك، سنتواصل معك فوراً</p>
+            <form class="order-form" onsubmit="sendQuickOrder(event)">
+                <select id="package-select">
+                    <option value="الباقة الأساسية (10 مقالات)">الباقة الأساسية - 10 مقالات</option>
+                    <option value="الباقة المتقدمة (50 مقالة)">الباقة المتقدمة - 50 مقالة</option>
+                    <option value="الباقة الشاملة (200+ مقالة)">الباقة الشاملة - 200+ مقالة</option>
+                </select>
+                <input type="tel" id="phone-number" placeholder="رقم الواتساب (مثال: 201280208018)" required>
+                <button type="submit" class="btn btn-primary">إرسال الطلب</button>
+            </form>
+        </div>
+
+        <!-- الفوتر -->
+        <div class="footer">
+            <p>© 2026 - جميع الحقوق محفوظة | خدمات السيو والأتمتة للأستاذ أشرف</p>
+            <a href="index.html" class="back-link">← العودة إلى المباريات الحية</a>
+        </div>
+    </div>
+
+    <script>
+        function sendQuickOrder(event) {
+            event.preventDefault();
+            const packageSelected = document.getElementById('package-select').value;
+            const phone = document.getElementById('phone-number').value;
+            
+            if (!phone) {
+                alert('الرجاء إدخال رقم الهاتف');
+                return;
+            }
+            
+            const message = `مرحباً أستاذ أشرف، أريد طلب: ${packageSelected}، رقمي للتواصل: ${phone}`;
+            const whatsappUrl = `https://wa.me/201280208018?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank');
+        }
+    </script>
+</body>
+</html>
